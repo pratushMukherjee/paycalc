@@ -3,3 +3,5 @@ bin/
 *.sqlite3
 .env
 vendor/
+
+*.exe
